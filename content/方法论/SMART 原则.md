@@ -1,3 +1,11 @@
+---
+title: SMART 原则
+date: 2026-12-01
+updated: 2026-12-01
+tags:
+  - SMART
+description: SMART 原则
+---
 ## Specific（具体）
 
 往什么方向去具体？
