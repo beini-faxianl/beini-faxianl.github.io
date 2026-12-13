@@ -1,0 +1,73 @@
+{
+  "savedViews": [],
+  "cameras": {},
+  "inkSizes": {
+    "pen": 1,
+    "highlighter": 1
+  },
+  "inkColors": {
+    "pen": "#cf3040",
+    "highlighter": "#ffd60a"
+  },
+  "penPalette": {
+    "0": "#2f6de0",
+    "1": "#000000",
+    "2": "#5f6673",
+    "3": "#f4f4f2",
+    "4": "#cf3040",
+    "5": "#de6b12",
+    "6": "#12873d",
+    "7": "#7a4bbd"
+  },
+  "highlighterPalette": {
+    "0": "#ffd60a",
+    "1": "#a9e34b",
+    "2": "#ff6b9d",
+    "3": "#3bc9db",
+    "4": "#ffa94d"
+  },
+  "pressureSensitivity": true,
+  "pressureChoice": true,
+  "inkSmoothing": true,
+  "inkAdaptsToTheme": false,
+  "inkReadableOnScreen": true,
+  "inkReadableInExports": true,
+  "inkPdfColorMode": "darken",
+  "pageOwners": {
+    "a7caeaaa-ff34-40cc-b226-2219266961df": "CVE/CVE-2026-129242.md",
+    "a3a28058-9c6d-4692-822a-d778fe6603e5": "AI/AI 写论文.md"
+  },
+  "partDoneFollows": {},
+  "eraserRadiusPx": 14,
+  "mouseInk": false,
+  "strokePrediction": true,
+  "booxMode": false,
+  "einkHintOffered": false,
+  "scribbleHintOffered": false,
+  "paperStyle": "none",
+  "pageGuides": true,
+  "extendCanvasWhileScrolling": false,
+  "hideStatusBarOnInkedNotes": false,
+  "penTools": "show",
+  "noteZoomControls": "auto",
+  "barsRestore": null,
+  "eraserMode": "stroke",
+  "penReticle": true,
+  "shapeSnap": true,
+  "scribbleErase": false,
+  "devDiagnostics": false,
+  "slidesInk": true,
+  "colorSizeCommands": false,
+  "penPresets": [],
+  "toolbarCorner": "top-right",
+  "stripFoldOrder": [
+    "editor:redo",
+    "handwriting:inline-tool-pan",
+    "handwriting:pen-ink-toggle",
+    "handwriting:paste-ink",
+    "handwriting:copy-selected-ink",
+    "handwriting:inline-tool-space"
+  ],
+  "inkFolder": ".handwriting",
+  "lastSeenVersion": "1.5.4"
+}

@@ -1,5 +1,6 @@
 {
-  "cssTheme": "GitHubDHC",
+  "cssTheme": "Things",
   "theme": "system",
-  "showRibbon": true
+  "showRibbon": true,
+  "textFontFamily": "Excalifont,Yozai"
 }
