@@ -1,3 +1,12 @@
+---
+title: Second-order SQL injection
+date: 2026-10-01
+updated: 2026-10-05
+tags:
+  - SQL
+  - 二阶
+description: Second-order SQL injection
+---
 二阶 SQL 注入，顾名思义，通过两阶段实现 SQL 注入。
 
 第一阶段，攻击者将 Payload 存入到目标数据库中（注册、修改 Profile 等操作都能实现）。
